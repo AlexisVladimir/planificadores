@@ -1,0 +1,22 @@
+{
+  "procesos": [
+    {
+      "id": 1,
+      "tiempo_llegada": 1,
+      "duracion": 3,
+      "prioridad": 1
+    },
+    {
+      "id": 2,
+      "tiempo_llegada": 1,
+      "duracion": 4,
+      "prioridad": 1
+    },
+    {
+      "id": 3,
+      "tiempo_llegada": 1,
+      "duracion": 5,
+      "prioridad": 1
+    }
+  ]
+}

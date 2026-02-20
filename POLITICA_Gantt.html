@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagrama de Gantt - Política</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 15px;
+        }
+        .gantt-chart {
+            margin-top: 30px;
+            overflow-x: auto;
+        }
+        .gantt-row {
+            display: flex;
+            margin-bottom: 20px;
+            align-items: center;
+        }
+        .gantt-label {
+            width: 120px;
+            font-weight: bold;
+            color: #333;
+            font-size: 14px;
+        }
+        .gantt-bar-container {
+            flex: 1;
+            height: 40px;
+            background-color: #f0f0f0;
+            border-radius: 5px;
+            position: relative;
+            border: 1px solid #ddd;
+        }
+        .gantt-bar {
+            height: 100%;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .gantt-bar:hover {
+            opacity: 0.8;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+        .timeline {
+            display: flex;
+            margin-bottom: 15px;
+            margin-top: 20px;
+        }
+        .timeline-label {
+            width: 120px;
+        }
+        .timeline-marks {
+            flex: 1;
+            display: flex;
+            justify-content: space-between;
+            color: #666;
+            font-size: 12px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 5px;
+        }
+        .info-box {
+            background-color: #f9f9f9;
+            border-left: 4px solid #667eea;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+        .info-box p {
+            margin: 8px 0;
+            color: #555;
+        }
+        .color-1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .color-2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .color-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .color-4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .color-5 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+        .color-6 { background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Diagrama de Gantt - Política</h1>
+        <div class="gantt-chart">
+            <div class="timeline">
+                <div class="timeline-label"></div>
+                <div class="timeline-marks">
+                    <span>0</span>
+                    <span>1</span>
+                    <span>2</span>
+                    <span>3</span>
+                    <span>4</span>
+                    <span>5</span>
+                    <span>6</span>
+                    <span>7</span>
+                    <span>8</span>
+                    <span>9</span>
+                    <span>10</span>
+                </div>
+            </div>
+            <div class="gantt-row">
+                <div class="gantt-label">Proceso 1</div>
+                <div class="gantt-bar-container">
+                    <div class="gantt-bar color-1" style="margin-left: 0%; width: 30%; min-width: 50px;" title="P1 [0-3]">
+                        P1
+                    </div>
+                </div>
+            </div>
+            <div class="gantt-row">
+                <div class="gantt-label">Proceso 2</div>
+                <div class="gantt-bar-container">
+                    <div class="gantt-bar color-2" style="margin-left: 30%; width: 30%; min-width: 50px;" title="P2 [3-6]">
+                        P2
+                    </div>
+                </div>
+            </div>
+            <div class="gantt-row">
+                <div class="gantt-label">Proceso 3</div>
+                <div class="gantt-bar-container">
+                    <div class="gantt-bar color-3" style="margin-left: 60%; width: 40%; min-width: 50px;" title="P3 [6-10]">
+                        P3
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="info-box">
+            <p><strong>Tiempo Total de Ejecución:</strong> 10 unidades</p>
+            <p><strong>Número de Procesos:</strong> 3</p>
+            <p><strong>Tiempo Promedio de Finalización:</strong> 3.33333 unidades</p>
+        </div>
+    </div>
+</body>
+</html>
